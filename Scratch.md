@@ -2,7 +2,7 @@
 <a name="getNews"></a>
 #### Scratch.getNews(callback)
 
-Retrieves a JSON object of the latest Scratch news (that is, the contents of [announcements](https://scratch.mit.edu/discuss/5/).
+Retrieves a JSON object of the latest Scratch news (that is, the contents of [announcements](https://scratch.mit.edu/discuss/5/)).
 
 * `callback(err, project)`
 
